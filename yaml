@@ -1,0 +1,12 @@
+project:
+  name: my-javascript-app
+  version: 1.0.0
+
+server:
+  host: localhost
+
+database:
+  type: mongodb
+  host: localhost
+  username: user
+  password: user123
